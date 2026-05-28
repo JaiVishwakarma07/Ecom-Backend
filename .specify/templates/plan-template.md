@@ -40,7 +40,16 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] API-First Contracts: `contracts/` artifacts are defined before implementation
+      and cover methods, payloads, error shapes, and auth flags.
+- [ ] Test-First Delivery: A RED->GREEN->REFACTOR strategy is defined with unit,
+      integration, and endpoint contract test expectations.
+- [ ] Security by Default: Endpoint auth is default-protected; any public route is
+      explicitly documented and justified.
+- [ ] Async Throughout: Design uses non-blocking I/O paths only; sync dependencies
+      are either removed or isolated with clear mitigation.
+- [ ] Observability by Default: Structured logging and metrics are defined per
+      endpoint (latency, status, errors) with verification criteria.
 
 ## Project Structure
 
